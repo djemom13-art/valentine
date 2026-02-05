@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dalitso ❤️</title>
+</head>
+
+<body style="
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(#ff9a9e,#fad0c4);
+  font-family:Georgia;
+  text-align:center;
+  overflow-x:hidden;
+  padding:30px 10px;
+">
+
+  <!-- SECTION 1: DISTANCE MESSAGE -->
+  <h1>Dalitso ❤️</h1>
+
+  <p style="max-width:420px; margin:20px auto; font-size:16px;">
+    I wasn’t going to let distance stop me  
+    from formally asking you to be my Valentine.
+    <br><br>
+    Even when we’re not in the same place,  
+    my heart has always been right there with you.
+  </p>
+
+  <!-- SECTION 2: PHOTOS -->
+  <div style="
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:30px 0;
+    flex-wrap:wrap;
+  ">
+    <img src="photo1.jpeg" style="width:180px; border-radius:20px;">
+    <img src="photo2.jpeg" style="width:180px; border-radius:20px;">
+    <img src="photo3.jpeg" style="width:180px; border-radius:20px;">
+  </div>
+
+  <!-- SECTION 3: LOVE MESSAGE -->
+  <p style="max-width:420px; margin:20px auto; font-size:16px;">
+    These pictures hold moments I’ll always cherish.  
+    Each one reminds me how deeply I love you,  
+    and how grateful I am to have you in my life.
+  </p>
+
+  <!-- QUESTION -->
+  <h2 style="margin-top:30px;">Will you be my Valentine? 💖</h2>
+
+  <!-- YES BUTTON -->
+  <button style="
+    padding:12px 24px;
+    font-size:16px;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    margin-top:10px;
+  "
+  onclick="window.location.href='https://wa.me/260971043522?text=Yes%20🥰%20I%20will%20be%20your%20Valentine%20❤️';">
+    YES 💕
+  </button>
+
+  <br><br>
+
+  <!-- NOT NO BUTTON -->
+  <button id="notNoBtn" style="
+    padding:10px 20px;
+    font-size:14px;
+    border-radius:20px;
+    background:#888;
+    color:white;
+    border:none;
+  ">
+    NOT NO 😅
+  </button>
+
+  <p id="notNoText" style="
+    display:none;
+    max-width:420px;
+    margin:15px auto;
+    font-size:15px;
+  ">
+    I just wanted you to know…  
+    loving you has never depended on distance.  
+    My choice has always been you ❤️
+  </p>
+
+  <!-- HEARTS SCRIPT -->
+  <script>
+    const notNoBtn = document.getElementById("notNoBtn");
+    const notNoText = document.getElementById("notNoText");
+
+    notNoBtn.onclick = function () {
+      notNoText.style.display = "block";
+    };
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.innerHTML = "❤️";
+      heart.style.position = "fixed";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.bottom = "-20px";
+      heart.style.fontSize = (14 + Math.random() * 22) + "px";
+      heart.style.opacity = Math.random();
+      heart.style.animation = "floatUp 6s linear";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+
+    setInterval(createHeart, 400);
+  </script>
+
+  <style>
+    @keyframes floatUp {
+      from { transform: translateY(0); }
+      to { transform: translateY(-110vh); }
+    }
+  </style>
+
+</body>
+</html>
+
+ 
